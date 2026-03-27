@@ -1,6 +1,6 @@
-# Lung-Nodules-Detection-and-Classification-using-UNet-DenseNet
 
-Achieved an accuracy of 99.96 % on Luna-16 dataset .
+
+Achieved an accuracy of 93 % on Luna-16 dataset .
 
 Problem Statement
 
@@ -8,11 +8,9 @@ Problem Statement
 The detection of lung cancer stands as a critical global health priority, emphasizing the significance of early identification for improved patient outcomes. Recent advancements in medical imaging have showcased the exceptional potential of deep learning techniques in addressing this concern. This study delves into the exploration of U-Net and DenseNet, two influential deep learning models, for the task of lung cancer detection using medical imaging data. The proposed methodology harnesses U-Net, a convolutional neural network (CNN) known for its adeptness in semantic segmentation, and DenseNet, a hybrid architecture characterized by dense connections among layers, to automate lung cancer detection from 3D computed tomography (CT) scans.
 
 •Project Scope
-1.	Develop a machine learning (ML) model for lung cancer detection using U-Net and DenseNet architectures.
-2.	Achieve an accuracy of at least 99.96% in lung nodule detection and classification.
-3.  Achieved validation of 99.9%. 
-5.	Package the model into a user-friendly web application accessible to healthcare professionals.
-6.	Integrate the model seamlessly with existing medical imaging workflows for efficient clinical use.
+.	Develop a machine learning (ML) model for lung cancer detection using U-Net and DenseNet architectures.
+.	Package the model into a user-friendly web application accessible to healthcare professionals.
+.	Integrate the model seamlessly with existing medical imaging workflows for efficient clinical use.
 
 
 •	Data Requirements:
